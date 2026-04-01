@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.item {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.box10 {
+    background-color: orange;
+    width: 200px;
+    height: 300px;
+    border-radius: 12px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-top: 100px;
+}
+.Info1 span {
+    color: black;
+}
+.box4 {
+    background-color: rgb(76, 163, 76);
+    border-radius: 12px;
+}
+.box10 p {
+    color: black;
+    opacity: 60%;
+}
+.box10 button {
+    background-color: rgb(49, 163, 49);
+    color: black;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: none;
+    margin-top: 20px;
+}
+.AllItemContainer {
+    display: flex;
+}
+.headerWrapper button {
+    padding: 8px 10px;
+    border-radius: 12px;
+    background-color: rgb(54, 134, 54);
+    border: none;
+}
+.headerWrapper {
+    gap: 25px;
+}
+.item2 {
+    padding-left: 30px;
+}
+.headerWrapper h2 {
+    margin-left: 30px;
+}
+.bigBox1 img {
+    border-radius: 12px;
+    display: flex;
+    display: flex;
+}
+.bigBox1 h2 {
+    font-size: 22px;
+}
+.bigBox1 {
+    margin-left: 50px;
+    display: flex;
+}
+.imgWrapper {
+    display: flex;
+}
+.imgWrapper img {
+    width: 15px;
+    height: 15px;
+}
+.Rate button {
+    background-color: orange;
+    color: black;
+    padding: 2px 5px;
+    border: none;
+    border-radius: 6px;
+}
+.twoDiv1 {
+    display: flex;
+}
+.twoDiv2 {
+    display: flex;
+}
